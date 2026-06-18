@@ -1,0 +1,28 @@
+{
+  "name": "@convivainc/conviva-js-custom-app-analytics-sdk",
+  "version": "2.2.0",
+  "description": "Conviva Custom App Analytics SDK — DPI sensor for non-browser JavaScript runtimes (Taro mini-programs, VegaOS / Amazon Kepler, React Native, embedded JS)",
+  "main": "conviva-js-custom-app-analytics-sdk.umd.min.js",
+  "types": "conviva-js-custom-app-analytics-sdk.umd.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+github.com:Conviva/conviva-js-custom-app-analytics-sdk.git"
+  },
+  "keywords": [
+    "Conviva",
+    "Custom",
+    "Application",
+    "Analytics",
+    "Mini-program",
+    "Taro",
+    "VegaOS",
+    "Kepler",
+    "React Native"
+  ],
+  "author": "Conviva Inc",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Conviva/conviva-js-custom-app-analytics-sdk/issues"
+  },
+  "homepage": "https://github.com/Conviva/conviva-js-custom-app-analytics-sdk#readme"
+}
