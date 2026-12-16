@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.3.2 (17/Dec/2026)
+* Updates the Diagnostic Info feature to have level based control, still disabled by default. It reports remote configuration failures, event delivery errors and errors encountered while tracking events.
+
 ## 2.2.0 (17/Jun/2026)
 * First production release of the Conviva Custom App Analytics SDK — a lightweight, runtime-agnostic Conviva DPI sensor for non-browser JavaScript runtimes (Taro mini-programs, Amazon Kepler / VegaOS, React Native, embedded JS, WebView surfaces).
 * Public API: `convivaAppTracker`, `trackPageView`, `trackCustomEvent`, `trackRevenueEvent`, `trackError`, `trackNetworkRequest`, `trackVideoEvent`, `trackClick`, `trackAppBackground`, `trackAppForeground`, `setUserId`, `setCustomTags`, `unsetCustomTags`, `setClientId`, `getClientId`, `setConversationId`, `setCustomUrl`, `setDocumentTitle`, `setReferrerUrl`, `flushBuffer`, `setBufferSize`, `setCollectorUrl`, `enableAnonymousTracking`, `disableAnonymousTracking`, `clearUserData`, `getPageViewId`, `preservePageViewId`, `getSamplingMode`, `addPlugin`, `cleanup`.
